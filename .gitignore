@@ -1,0 +1,67 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Coverage / caches
+coverage/
+.turbo/
+.cache/
+
+# Package manager artifacts
+.pnpm-store/
+
+# Local runtime / temp files
+tmp/
+temp/
+*.tmp
+
+# Large archives / binaries
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.psd
+*.ai
+*.sketch
+*.fig
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.xls
+*.xlsx
+
+# Local test outputs / screenshots
+screenshots/
+recordings/
+playwright-report/
+test-results/
